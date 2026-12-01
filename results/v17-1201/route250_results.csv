@@ -1,0 +1,43 @@
+model,route,dataset,instances,correct,accuracy_percent,mean_calls,mean_tokens,mean_seconds
+GPT-5.4-mini,Fast Only,Mamo-E,50,47,94.0,3.3,11185,17.4
+DeepSeek-V4.1-Flash,Fast Only,Mamo-E,50,44,88.0,2.9,10769,14.2
+GPT-5.4-mini,Fast Only,NLP4LP,50,43,86.0,3.1,10309,14.8
+DeepSeek-V4.1-Flash,Fast Only,NLP4LP,50,43,86.0,2.7,8927,11.8
+GPT-5.4-mini,Fast Only,Mamo-C,50,36,72.0,3.2,16456,22.4
+DeepSeek-V4.1-Flash,Fast Only,Mamo-C,50,32,64.0,3.4,16495,20.6
+GPT-5.4-mini,Fast Only,IndustryOR easy,40,26,65.0,3.2,12728,17.7
+DeepSeek-V4.1-Flash,Fast Only,IndustryOR easy,40,27,67.5,3.1,13249,18.0
+GPT-5.4-mini,Fast Only,IndustryOR medium,40,17,42.5,3.3,14438,20.5
+DeepSeek-V4.1-Flash,Fast Only,IndustryOR medium,40,17,42.5,3.4,16500,23.4
+GPT-5.4-mini,Fast Only,IndustryOR hard,20,8,40.0,3.4,15691,28.5
+DeepSeek-V4.1-Flash,Fast Only,IndustryOR hard,20,8,40.0,3.4,21010,26.3
+GPT-5.4-mini,Fast Only,Overall,250,177,70.8,3.2,13192,19.3
+DeepSeek-V4.1-Flash,Fast Only,Overall,250,171,68.4,3.1,13679,18.0
+GPT-5.4-mini,DG-MCTS,Mamo-E,50,46,92.0,40.0,130006,142.9
+DeepSeek-V4.1-Flash,DG-MCTS,Mamo-E,50,45,90.0,16.9,92327,340.6
+GPT-5.4-mini,DG-MCTS,NLP4LP,50,44,88.0,70.9,219600,269.4
+DeepSeek-V4.1-Flash,DG-MCTS,NLP4LP,50,43,86.0,13.7,74997,291.4
+GPT-5.4-mini,DG-MCTS,Mamo-C,50,38,76.0,48.2,253578,233.2
+DeepSeek-V4.1-Flash,DG-MCTS,Mamo-C,50,39,78.0,9.4,86657,329.2
+GPT-5.4-mini,DG-MCTS,IndustryOR easy,40,31,77.5,64.6,244956,420.1
+DeepSeek-V4.1-Flash,DG-MCTS,IndustryOR easy,40,33,82.5,8.7,75963,340.7
+GPT-5.4-mini,DG-MCTS,IndustryOR medium,40,19,47.5,86.7,401047,480.1
+DeepSeek-V4.1-Flash,DG-MCTS,IndustryOR medium,40,19,47.5,11.4,119571,582.6
+GPT-5.4-mini,DG-MCTS,IndustryOR hard,20,12,60.0,85.3,441588,402.1
+DeepSeek-V4.1-Flash,DG-MCTS,IndustryOR hard,20,14,70.0,7.9,94091,468.1
+GPT-5.4-mini,DG-MCTS,Overall,250,190,76.0,62.9,259324,305.3
+DeepSeek-V4.1-Flash,DG-MCTS,Overall,250,193,77.2,11.8,89609,377.4
+GPT-5.4-mini,Always Slow,Mamo-E,50,45,90.0,98.6,303280,348.9
+DeepSeek-V4.1-Flash,Always Slow,Mamo-E,50,46,92.0,30.0,151108,562.0
+GPT-5.4-mini,Always Slow,NLP4LP,50,45,90.0,87.4,267023,361.2
+DeepSeek-V4.1-Flash,Always Slow,NLP4LP,50,43,86.0,31.5,151739,582.0
+GPT-5.4-mini,Always Slow,Mamo-C,50,37,74.0,97.0,445617,419.6
+DeepSeek-V4.1-Flash,Always Slow,Mamo-C,50,37,74.0,23.3,171571,642.6
+GPT-5.4-mini,Always Slow,IndustryOR easy,40,30,75.0,101.6,376867,389.9
+DeepSeek-V4.1-Flash,Always Slow,IndustryOR easy,40,34,85.0,19.8,139124,617.7
+GPT-5.4-mini,Always Slow,IndustryOR medium,40,20,50.0,104.8,476715,449.1
+DeepSeek-V4.1-Flash,Always Slow,IndustryOR medium,40,18,45.0,15.5,148519,720.1
+GPT-5.4-mini,Always Slow,IndustryOR hard,20,12,60.0,90.1,436263,539.9
+DeepSeek-V4.1-Flash,Always Slow,IndustryOR hard,20,13,65.0,15.3,141422,679.4
+GPT-5.4-mini,Always Slow,Overall,250,189,75.6,96.8,374658,403.4
+DeepSeek-V4.1-Flash,Always Slow,Overall,250,191,76.4,23.8,152220,625.7
